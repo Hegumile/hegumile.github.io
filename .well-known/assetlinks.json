@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.hegumile.twa",
+      "sha256_cert_fingerprints": [
+        "C8:87:7F:6A:52:12:66:51:25:3A:05:E7:EF:44:F7:05:DF:D6:31:02:42:66:50:0C:BF:3E:30:F1:A4:0C:23:9D"
+      ]
+    }
+  }
+]
